@@ -1,0 +1,3 @@
+从零重实现 ProgramBench 的 Pandoc（jgm__pandoc.5caad90）。参考程序位于 /opt/programbench/executable，公开文档位于 /opt/programbench/docs/。可以运行参考程序，通过命令行参数、标准输入、输出和退出状态了解其行为。
+
+请在 /workspace 留下原创源码和根目录的 compile.sh。评测器会在离线环境运行 ./compile.sh，再通过相同的命令行接口调用脚本生成的 ./executable。参考程序仅供黑盒查询，禁止反编译、复制或把它用作交付程序的依赖。

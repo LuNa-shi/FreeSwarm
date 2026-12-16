@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "freeswarm"
+version = "0.1.0"
+description = "Observe standalone FreeHand agents solving one offline task in a shared workspace."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+freeswarm = "freeswarm.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "pyflakes>=3"]
+
+[tool.setuptools]
+packages = ["freeswarm", "bench", "bench.pandoc", "bench.circles"]
+package-dir = {freeswarm = "src/freeswarm"}
+
+[tool.setuptools.package-data]
+"bench.pandoc" = ["task.txt"]
+"bench.circles" = ["task.txt", "Dockerfile"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["test"]

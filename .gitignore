@@ -1,0 +1,42 @@
+# Third-party checkouts, local Python environments and caches
+/.deps
+/.venv
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Experiment inputs, recordings, submissions and generated reports
+/runs/
+/dist/
+*.jsonl
+*.log
+*.sock
+*.tar.gz
+*.zip
+*.html
+*.pdf
+
+# Local provider profiles and credentials
+.env
+.env.*
+models.json
+profile.json
+credentials.json
+*.pem
+*.key
+
+# Packaging
+/build/
+*.egg-info/
+*.whl
+.coverage
+
+# Local experiment exports and provider credentials
+/reports/
+/wire/
+.envrc
+*.p12
+*.pfx
+*.token
+secrets.json
+auth.json

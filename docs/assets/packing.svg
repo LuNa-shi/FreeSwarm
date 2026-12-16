@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 674" role="img">
+<title>26 circles in the unit square. Sum of radii 2.635983084917607783186569485443481730396676798274474857745765</title>
+<rect width="620" height="674" fill="#f8fafc"/>
+<text x="20" y="35" font-family="sans-serif" font-size="20" fill="#162b46">26 circles</text>
+<text x="600" y="35" text-anchor="end" font-family="monospace" font-size="17" fill="#084963">Σ r = 2.635983084917607783…</text>
+<rect x="20" y="56" width="580" height="580" fill="#ffffff" stroke="#24374b" stroke-width="1.6"/>
+<circle cx="179.698717727" cy="348.591578809" r="68.225219067" fill="#146580"><title>Circle 1, x=0.2753426167714403, y=0.49553176067435684, r=0.1176296880465418</title></circle>
+<text x="179.698718" y="353.591579" fill="white" font-family="monospace" text-anchor="middle" font-size="15">1</text>
+<circle cx="450.388677207" cy="290.772554895" r="55.691005940" fill="#298a88"><title>Circle 2, x=0.7420494434605924, y=0.5952197329397327, r=0.09601897575825384</title></circle>
+<text x="450.388677" y="295.772555" fill="white" font-family="monospace" text-anchor="middle" font-size="15">2</text>
+<circle cx="178.892646982" cy="117.005884956" r="61.005884956" fill="#298a88"><title>Circle 3, x=0.2739528396239524, y=0.8948174397312509, r=0.10518256026874903</title></circle>
+<text x="178.892647" y="122.005885" fill="white" font-family="monospace" text-anchor="middle" font-size="15">3</text>
+<circle cx="365.704767107" cy="214.394685699" r="58.348213335" fill="#298a88"><title>Circle 4, x=0.5960427019081352, y=0.7269057143115958, r=0.1006003678187114</title></circle>
+<text x="365.704767" y="219.394686" fill="white" font-family="monospace" text-anchor="middle" font-size="15">4</text>
+<circle cx="95.528238618" cy="465.126496507" r="75.528238618" fill="#146580"><title>Circle 5, x=0.1302211010652244, y=0.2946094887818269, r=0.1302211010652244</title></circle>
+<text x="95.528239" y="470.126497" fill="white" font-family="monospace" text-anchor="middle" font-size="15">5</text>
+<circle cx="69.257232224" cy="105.257232224" r="49.257232224" fill="#298a88"><title>Circle 6, x=0.08492626245489907, y=0.9150737375451009, r=0.08492626245489907</title></circle>
+<text x="69.257232" y="110.257232" fill="white" font-family="monospace" text-anchor="middle" font-size="15">6</text>
+<circle cx="244.415660978" cy="465.047285752" r="65.004711591" fill="#146580"><title>Circle 7, x=0.3869235534096021, y=0.29474605904894935, r=0.11207708895025613</title></circle>
+<text x="244.415661" y="470.047286" fill="white" font-family="monospace" text-anchor="middle" font-size="15">7</text>
+<circle cx="415.606424901" cy="111.767773747" r="55.767773747" fill="#298a88"><title>Circle 8, x=0.6820800429325906, y=0.903848665954235, r=0.096151334045765</title></circle>
+<text x="415.606425" y="116.767774" fill="white" font-family="monospace" text-anchor="middle" font-size="15">8</text>
+<circle cx="65.739016291" cy="347.575021202" r="45.739016291" fill="#915623"><title>Circle 9, x=0.07886037291596375, y=0.49728444620410933, r=0.07886037291596375</title></circle>
+<text x="65.739016" y="352.575021" fill="white" font-family="monospace" text-anchor="middle" font-size="15">9</text>
+<circle cx="301.068465538" cy="576.224898318" r="59.775101682" fill="#298a88"><title>Circle 10, x=0.48460080265191596, y=0.10306052014158247, r=0.10306052014158247</title></circle>
+<text x="301.068466" y="581.224898" fill="white" font-family="monospace" text-anchor="middle" font-size="15">10</text>
+<circle cx="450.601888711" cy="402.051905510" r="55.588548932" fill="#298a88"><title>Circle 11, x=0.7424170495016357, y=0.40335878360268096, r=0.09584232574550473</title></circle>
+<text x="450.601889" y="407.051906" fill="white" font-family="monospace" text-anchor="middle" font-size="15">11</text>
+<circle cx="299.905437682" cy="116.010995348" r="60.010995348" fill="#298a88"><title>Circle 12, x=0.48259558221054255, y=0.8965327666420478, r=0.1034672333579522</title></circle>
+<text x="299.905438" y="121.010995" fill="white" font-family="monospace" text-anchor="middle" font-size="15">12</text>
+<circle cx="366.628181905" cy="478.454686138" r="57.941043344" fill="#298a88"><title>Circle 13, x=0.5976347963876628, y=0.2716298514860015, r=0.0998983505927547</title></circle>
+<text x="366.628182" y="483.454686" fill="white" font-family="monospace" text-anchor="middle" font-size="15">13</text>
+<circle cx="535.529415942" cy="120.470584058" r="64.470584058" fill="#146580"><title>Circle 14, x=0.8888438205895551, y=0.8888438205895551, r=0.11115617941044487</title></circle>
+<text x="535.529416" y="125.470584" fill="white" font-family="monospace" text-anchor="middle" font-size="15">14</text>
+<circle cx="97.289972207" cy="228.660475448" r="77.289972207" fill="#146580"><title>Circle 15, x=0.1332585727708116, y=0.7023095250891598, r=0.1332585727708116</title></circle>
+<text x="97.289972" y="233.660475" fill="white" font-family="monospace" text-anchor="middle" font-size="15">15</text>
+<circle cx="546.296584928" cy="238.153047248" r="53.703415072" fill="#298a88"><title>Circle 16, x=0.9074079050485645, y=0.6859430219867827, r=0.09259209495143546</title></circle>
+<text x="546.296585" y="243.153047" fill="white" font-family="monospace" text-anchor="middle" font-size="15">16</text>
+<circle cx="545.522144379" cy="346.331545899" r="54.477855621" fill="#298a88"><title>Circle 17, x=0.9060726627225565, y=0.4994283691390393, r=0.0939273372774435</title></circle>
+<text x="545.522144" y="351.331546" fill="white" font-family="monospace" text-anchor="middle" font-size="15">17</text>
+<circle cx="416.289950284" cy="580.475249002" r="55.524750998" fill="#298a88"><title>Circle 18, x=0.6832585349730809, y=0.0957323293070216, r=0.0957323293070216</title></circle>
+<text x="416.289950" y="585.475249" fill="white" font-family="monospace" text-anchor="middle" font-size="15">18</text>
+<circle cx="69.090910404" cy="586.909089596" r="49.090910404" fill="#298a88"><title>Circle 19, x=0.08463950069577308, y=0.08463950069577308, r=0.08463950069577308</title></circle>
+<text x="69.090910" y="591.909090" fill="white" font-family="monospace" text-anchor="middle" font-size="15">19</text>
+<circle cx="327.378783457" cy="346.772516208" r="79.466049472" fill="#146580"><title>Circle 20, x=0.529963419753192, y=0.49866807550340203, r=0.13701043012374758</title></circle>
+<text x="327.378783" y="351.772516" fill="white" font-family="monospace" text-anchor="middle" font-size="15">20</text>
+<circle cx="546.412900089" cy="454.392830217" r="53.587099911" fill="#298a88"><title>Circle 21, x=0.9076084484290412, y=0.3131158099704018, r=0.09239155157095885</title></circle>
+<text x="546.412900" y="459.392830" fill="white" font-family="monospace" text-anchor="middle" font-size="15">21</text>
+<circle cx="462.930670242" cy="496.967893802" r="40.124792287" fill="#915623"><title>Circle 22, x=0.7636735693833857, y=0.23971052792753655, r=0.06918067635723449</title></circle>
+<text x="462.930670" y="501.967894" fill="white" font-family="monospace" text-anchor="middle" font-size="15">22</text>
+<circle cx="462.516140919" cy="195.575607095" r="40.275312353" fill="#915623"><title>Circle 23, x=0.7629588636539986, y=0.7593524015609318, r=0.06944019371125837</title></circle>
+<text x="462.516141" y="200.575607" fill="white" font-family="monospace" text-anchor="middle" font-size="15">23</text>
+<circle cx="179.374304343" cy="574.061716115" r="61.938283885" fill="#298a88"><title>Circle 24, x=0.27478328335082064, y=0.10679014462858101, r=0.10679014462858101</title></circle>
+<text x="179.374304" y="579.061716" fill="white" font-family="monospace" text-anchor="middle" font-size="15">24</text>
+<circle cx="241.366189783" cy="228.486429855" r="66.786350493" fill="#146580"><title>Circle 25, x=0.381665844452646, y=0.7026096036990243, r=0.11514888016002299</title></circle>
+<text x="241.366190" y="233.486430" fill="white" font-family="monospace" text-anchor="middle" font-size="15">25</text>
+<circle cx="535.748172581" cy="571.748172581" r="64.251827419" fill="#146580"><title>Circle 26, x=0.8892209872092841, y=0.11077901279071589, r=0.11077901279071589</title></circle>
+<text x="535.748173" y="576.748173" fill="white" font-family="monospace" text-anchor="middle" font-size="15">26</text>
+<text x="20" y="658" font-size="12" font-family="monospace" fill="#334155">Unit square  /  325 pairwise checks  /  no tolerance</text></svg>

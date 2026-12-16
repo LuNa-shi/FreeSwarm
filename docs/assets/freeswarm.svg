@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 154" width="820" height="154" role="img" aria-labelledby="title desc">
+  <title id="title">FreeSwarm</title>
+  <desc id="desc">Four peer processes with equal access to one workspace produce a single submission.</desc>
+  <defs>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="1" fill="#364355"/>
+    </pattern>
+  </defs>
+  <rect width="820" height="154" rx="16" fill="#101b2b"/>
+  <rect x="374" y="10" width="432" height="134" rx="10" fill="url(#grid)"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="36" y="83" fill="#f6fbff" font-size="52" font-weight="700" letter-spacing="-2">Free<tspan fill="#71dfc2">Swarm</tspan></text>
+    <text x="40" y="113" fill="#becddd" font-family="monospace" font-size="14">4 peers  /  1 workspace  /  1 submission</text>
+  </g>
+  <g fill="none" stroke-width="2.2" stroke-linecap="round">
+    <path d="M486 29 C540 29 522 57 571 57" stroke="#89b8ff"/>
+    <path d="M486 61 C531 61 532 70 571 70" stroke="#f9bd6c"/>
+    <path d="M486 93 C531 93 532 84 571 84" stroke="#d5a1fd"/>
+    <path d="M486 125 C540 125 522 97 571 97" stroke="#71dfc2"/>
+    <path d="M663 77 H730 m-7 -7 7 7 -7 7" stroke="#b1c1d5"/>
+  </g>
+  <g font-family="monospace" font-size="13" text-anchor="end">
+    <text x="465" y="34" fill="#89b8ff">peer_0</text><circle cx="481" cy="29" r="5" fill="#89b8ff"/>
+    <text x="465" y="66" fill="#f9bd6c">peer_1</text><circle cx="481" cy="61" r="5" fill="#f9bd6c"/>
+    <text x="465" y="98" fill="#d5a1fd">peer_2</text><circle cx="481" cy="93" r="5" fill="#d5a1fd"/>
+    <text x="465" y="130" fill="#71dfc2">peer_3</text><circle cx="481" cy="125" r="5" fill="#71dfc2"/>
+  </g>
+  <g fill="#172a3a" stroke="#71dfc2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M572 107 V45 H608 L616 53 H662 V107 Z"/>
+    <path d="M573 64 H661 M603 78 l-8 7 8 7 m27 -14 8 7 -8 7 m-10 -18 -7 22" fill="none"/>
+    <path d="M744 53 H768 L783 68 V101 H744 Z M768 53 V68 H783 M754 78 H773 M754 87 H768" stroke="#e6f0fc"/>
+  </g>
+</svg>
